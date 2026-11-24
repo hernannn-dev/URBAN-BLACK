@@ -1,0 +1,3 @@
+Extrae el contenido del ZIP en C:\xampp\htdocs\ (no dentro de frontend).
+Se agregaran solamente las carpetas organizativas que faltan.
+No reemplaza tus archivos existentes ni instala Laravel.
